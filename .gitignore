@@ -1,0 +1,6 @@
+# Vitrine publique : aucun code, aucun secret.
+.env
+*.env
+*.log
+*.zip
+.DS_Store

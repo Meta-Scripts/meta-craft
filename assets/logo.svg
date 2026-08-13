@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="88" viewBox="0 0 360 88" role="img" aria-label="META /scripts">
+  <rect width="360" height="88" fill="none"/>
+  <!-- mark: terminal prompt -->
+  <g>
+    <rect x="8" y="18" width="52" height="52" rx="13" fill="#13131b" stroke="#2b2c3a" stroke-width="1.5"/>
+    <path d="M23 34 l10 10 l-10 10" fill="none" stroke="#e5352b" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="37" y="50" width="14" height="4.2" rx="2.1" fill="#e5352b"/>
+  </g>
+  <!-- wordmark -->
+  <text x="76" y="56" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="38" font-weight="800" letter-spacing="1.5" fill="#edeef3">META</text>
+  <text x="212" y="56" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" font-weight="700" fill="#e5352b">/scripts</text>
+</svg>
